@@ -201,5 +201,4 @@ http://localhost:8501
 This project is developed for academic and educational purposes. Its predictions are model-based estimates and should not be treated as actual financial advice or final loan approval decisions.
 
 
-**Department of Computer Science and Engineering**  
-**Aditya University**
+
